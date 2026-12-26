@@ -56,7 +56,7 @@ Traduzo artigos e IA para a vida real: pesquisa, apps e resumos que ajudam quem 
 <div>
   <a href="https://www.linkedin.com/in/juliana-costa-642673181/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:julianaccarmem@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://www.instagram.com/ju.medtech" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/julianakrmem" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://discordapp.com/users/392791775988678657" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="http://lattes.cnpq.br/8502192893322594" target="_blank"><img src="https://img.shields.io/badge/Lattes-CNPq-%23005A9C?style=for-the-badge" alt="Currículo Lattes"></a>
   <a href="https://orcid.org/0009-0007-8636-3695" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0007--8636--3695-%23A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
