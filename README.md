@@ -2,11 +2,12 @@
 
 ## Oiii, aqui é a Ju! 👋
 
-Desenvolvedora front-end e estudante de **Medicina** (FAG – Faculdade Guarulhos) e de **Terapia Ocupacional** (UniFatecie).
-Gosto de juntar clínica, funcionalidade e tecnologia em ferramentas simples que ajudam quem atende e quem está aprendendo.
+Estudante de **Medicina** (FAG – Faculdade de Guarulhos) e de **Terapia Ocupacional** (UniFatecie), ex-programadora.
+Traduzo artigos e IA para a vida real: pesquisa, apps e resumos que ajudam quem atende e quem está aprendendo.
 
-- 🩺 Presidente da Liga Acadêmica de Ortopedia e Traumatologia
-- 💻 Front-end com React, TypeScript e Next.js
+- 🩺 Presidente da LAOT-FAG, a Liga Acadêmica de Ortopedia e Traumatologia, e vice-presidente do Centro Acadêmico
+- 🔬 Pesquisa em saúde da criança, ortopedia pediátrica e Terapia Ocupacional
+- 💻 Front-end com React, TypeScript e Next.js, e machine learning aplicado à saúde
 - 🌱 Construindo apps educativos de saúde, todos open source
 
 <br clear="right"/>
@@ -16,9 +17,11 @@ Gosto de juntar clínica, funcionalidade e tecnologia em ferramentas simples que
 | Projeto | O que faz | Stack |
 | --- | --- | --- |
 | [**AnamneseKit**](https://github.com/julianakrmem/anamnesekit) · [abrir ↗](https://julianakrmem.github.io/anamnesekit/) | Roteiros de anamnese sob medida por cenário (PS, UBS, retorno, pré-exame, ginecológica), público adulto ou pediátrico e focos clínicos, com modo de preenchimento, exportação e modo estudo. | React · TypeScript · Vite |
-| [**OrtoScore**](https://github.com/julianakrmem/ortoscore) · [abrir ↗](https://julianakrmem.github.io/ortoscore/) | Escores ortopédicos e de trauma com perguntas guiadas: Ottawa, Canadian C-Spine, NEXUS, MESS, Gustilo-Anderson, Salter-Harris, Garden, Kocher e Mirels. | React · TypeScript |
-| [**PediDose**](https://github.com/julianakrmem/pedidose) · [abrir ↗](https://julianakrmem.github.io/pedidose/) | Calculadora educacional de doses pediátricas por peso, com travas de segurança, prescrição formatada e testes. | React · TypeScript · Tailwind |
+| [**OrtoScore**](https://github.com/julianakrmem/ortoscore) · [abrir ↗](https://julianakrmem.github.io/ortoscore/) | Escores ortopédicos e de trauma com perguntas guiadas: Ottawa, Canadian C-Spine, NEXUS, MESS, Gustilo-Anderson, Salter-Harris, Garden, Kocher e Mirels, cada um com a base científica do estudo que o derivou. | React · TypeScript |
+| [**PediDose**](https://github.com/julianakrmem/pedidose) · [abrir ↗](https://julianakrmem.github.io/pedidose/) | Calculadora educacional de doses pediátricas por peso, com travas de segurança, prescrição formatada, base científica de cada dose e testes. | React · TypeScript · Tailwind |
 | [**Mapa AVD & Dor**](https://github.com/julianakrmem/mapa-avd-dor) · [abrir ↗](https://julianakrmem.github.io/mapa-avd-dor/) | Ferramenta educativa de Terapia Ocupacional para adaptar atividades de vida diária em pessoas com dor. | Next.js · TypeScript |
+| [**Anatomia Interativa**](https://github.com/julianakrmem/anatomia-interativa) · [abrir ↗](https://julianakrmem.github.io/anatomia-interativa/) | Resumos interativos de anatomia e fisiologia dos 10 sistemas do corpo humano, com quiz de 200 perguntas e correção comentada. Responsivo, feito para estudar no celular. | HTML · CSS · JavaScript |
+| [**Insulina Inteligente**](https://github.com/julianakrmem/insulina-inteligente) | Predição de diabetes com machine learning: limpeza dos dados, Regressão Logística e Random Forest, com gráficos, importância das variáveis e curva ROC. | Python · scikit-learn |
 
 > Todos são materiais educativos: apoiam o estudo e o raciocínio clínico, sem substituir o julgamento profissional.
 
@@ -35,6 +38,8 @@ Gosto de juntar clínica, funcionalidade e tecnologia em ferramentas simples que
   <img align="center" alt="HTML5" height="32" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="CSS3" height="32" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="Git" height="32" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+  <img align="center" alt="Python" height="32" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="scikit-learn" height="32" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg">
 </div>
 
 ### 📊 Estatísticas
@@ -51,7 +56,7 @@ Gosto de juntar clínica, funcionalidade e tecnologia em ferramentas simples que
 <div>
   <a href="https://www.linkedin.com/in/juliana-costa-642673181/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:julianaccarmem@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://www.instagram.com/julianakrmem" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/ju.medtech" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://discordapp.com/users/392791775988678657" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="http://lattes.cnpq.br/8502192893322594" target="_blank"><img src="https://img.shields.io/badge/Lattes-CNPq-%23005A9C?style=for-the-badge" alt="Currículo Lattes"></a>
   <a href="https://orcid.org/0009-0007-8636-3695" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0007--8636--3695-%23A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
